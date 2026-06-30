@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login simple</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="panel hero">
+      <p class="eyebrow">DWI</p>
+      <h1>Acceso sencillo para trabajar en el repositorio</h1>
+      <p class="copy">Un login básico, sin backend complejo, para entrar y seguir haciendo cambios con una sesión guardada en el navegador.</p>
+      <div class="hint">
+        <span>Usuario</span>
+        <strong>admin</strong>
+        <span>Contraseña</span>
+        <strong>1234</strong>
+      </div>
+    </section>
+
+    <section class="panel auth">
+      <form id="loginForm" class="card">
+        <h2>Iniciar sesión</h2>
+        <label>
+          Usuario
+          <input id="username" name="username" type="text" autocomplete="username" required>
+        </label>
+        <label>
+          Contraseña
+          <input id="password" name="password" type="password" autocomplete="current-password" required>
+        </label>
+        <button type="submit">Entrar</button>
+        <p id="message" class="message" aria-live="polite"></p>
+      </form>
+
+      <section id="dashboard" class="card dashboard hidden" aria-live="polite">
+        <p class="status">Sesión activa</p>
+        <h2>Bienvenido</h2>
+        <p>Ya puedes usar esta sesión para navegar o adaptar la app a lo que necesites después.</p>
+        <button id="logoutButton" type="button" class="secondary">Cerrar sesión</button>
+      </section>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
